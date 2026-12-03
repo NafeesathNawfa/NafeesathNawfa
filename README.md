@@ -4,7 +4,7 @@
 
 # Nafeesath Nawfa L H F
 
-> Backend or systems engineer
+> Computer Science Engineer
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=nafeesathnawfa&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F275982203%3Fv%3D4" alt="nafeesathnawfa hero visual" />
